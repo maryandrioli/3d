@@ -1,0 +1,3 @@
+Abra index.html no navegador.
+Para incluir fotos, coloque-as na pasta fotos/ e acrescente-as em index.html.
+Os arquivos para impressão estão em arquivos/.
