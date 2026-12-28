@@ -5,6 +5,6 @@ img,video{width:100%;display:block;border-radius:8px}article{border-top:1px soli
 .viewer canvas{width:100%;height:auto;display:block;border-radius:8px;touch-action:none}
 .legenda,figcaption,.vazio,.nota{font-size:.9rem;color:#665e55}.aviso{border-left:4px solid #b5651d;padding-left:.8rem}
 .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.8rem}figure{margin:0}.grade img{aspect-ratio:3/4;object-fit:cover}
-.grade img[src^="imagens"]{aspect-ratio:4/3}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid #e5ded3;vertical-align:top;font-size:.95rem}
+.grade img[src^="imagens"]{aspect-ratio:4/3}.grade img[src*="sankofa-referencia"]{object-fit:contain;background:#fff}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid #e5ded3;vertical-align:top;font-size:.95rem}
 .btn,button{display:inline-block;border:1px solid #8a3f26;border-radius:6px;padding:.55rem 1rem;background:#8a3f26;color:#fff;font:inherit;font-size:.95rem;text-decoration:none;cursor:pointer;margin:0 .5rem .5rem 0}
-.btn.sec,button{background:transparent;color:#8a3f26}[hidden]{display:none!important}
+.btn.sec,button{background:transparent;color:#8a3f26}
