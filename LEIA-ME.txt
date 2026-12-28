@@ -1,3 +1,4 @@
 Abra index.html no navegador.
 Para incluir fotos, coloque-as na pasta fotos/ e acrescente-as em index.html.
 Os arquivos para impressão estão em arquivos/.
+Licença: CC BY-NC 4.0 (uso não comercial, com atribuição). Ver LICENSE.md.
