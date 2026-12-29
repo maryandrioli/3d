@@ -1,0 +1,284 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sankofa no Tinkercad</title><link rel="stylesheet" href="estilo.css">
+<style>.passo{margin:1.2rem 0}.passo img{border:1px solid #e5ded3;max-height:600px;object-fit:contain;background:#fff}.rolagem{overflow-x:auto}</style></head><body>
+<header><p><a href="index.html#tinkercad">Voltar às ideias para impressão 3D</a></p><h1>Sankofa no Tinkercad</h1>
+<p>Como modelar o suporte sankofa para tubo com jiboia, por Mary Grace Andrioli. A modelagem teve apoio de ferramenta de inteligência artificial (Claude).</p></header>
+<main><p class="aviso">Este arquivo ainda não foi testado: a peça não foi impressa. Compartilho os processos apenas para fins didáticos.</p>
+<video src="videos/sankofa-tinkercad.mp4" poster="imagens/tk-capa.jpg" controls playsinline preload="metadata"></video><p class="legenda">Vídeo com legendas, sem áudio.</p>
+<h2>Como o Tinkercad funciona</h2>
+<p>O Tinkercad é um programa de modelagem 3D usado no navegador. As peças são montadas sobre o plano de trabalho, pela combinação de formas prontas.</p>
+<ul><li><strong>Formas:</strong> são arrastadas do painel lateral para o plano.</li>
+<li><strong>Sólido e orifício:</strong> o sólido acrescenta material; o orifício o retira quando as formas são agrupadas (Ctrl + G, ou Cmd + G no macOS).</li>
+<li><strong>Dimensões e posição:</strong> as alças e a Régua definem as medidas em milímetros.</li>
+<li><strong>Rotação e apoio:</strong> as setas curvas giram a peça; a tecla D a apoia no plano.</li>
+<li><strong>Vistas:</strong> o cubo de visualização alterna entre vistas superior, frontal e lateral.</li>
+<li><strong>Importar e exportar:</strong> um contorno em SVG entra como forma sólida; a peça pronta sai em STL.</li></ul>
+<h2>Como fazer: roteiro da versão final</h2>
+<ol><li>Vetorize o contorno da ave, salve em SVG e use Importar no Tinkercad.</li>
+<li>Defina a espessura de 28 mm.</li>
+<li>Ponha a ave em pé (rotação de 90°), apoie com D e eleve 14 mm.</li>
+<li>Abra o furo do tubo com um cilindro orifício de 18,5 mm e agrupe à ave.</li>
+<li>Crie a base de 180 × 140 × 14 mm.</li>
+<li>Una uma sapata de 32 × 28 × 12 mm sob cada pé e abra os encaixes de 32,5 × 28,5 mm na base.</li>
+<li>Separe as peças, deite a ave e exporte uma de cada vez em STL.</li></ol>
+<p>As posições de cada forma estão no registro abaixo, na seção da versão refeita.</p>
+<h2>Apresentação e medidas de referência</h2>
+<p>Este registro descreve a modelagem, no Tinkercad, de um suporte sankofa para tubo com jiboia, em duas versões: a primeira, com formas básicas, não reproduziu o símbolo; a segunda, refeita a partir do contorno vetorizado, é a versão corrigida. A peça não foi impressa nem testada. A referência é o <a href="https://maryandrioli.github.io/3d/#sankofa">projeto publicado na página de ideias para impressão 3D</a>, consultada em 29/12/2026.</p>
+<p>A página informa a altura, a base e o tubo. As demais dimensões não constam na parte consultada e foram estimadas para a modelagem, algumas a partir das imagens.</p>
+<div class="rolagem"><table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Medida adotada</th>
+<th>Origem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Altura da peça montada</td>
+<td>240 mm</td>
+<td>Página (cerca de 24 cm)</td>
+</tr>
+<tr>
+<td>Base</td>
+<td>180 × 140 mm</td>
+<td>Página (18 × 14 cm)</td>
+</tr>
+<tr>
+<td>Tubo de vidro</td>
+<td>17,9 mm × cerca de 190 mm</td>
+<td>Página (comprimento estimado por foto)</td>
+</tr>
+<tr>
+<td>Espessura da base</td>
+<td>14 mm</td>
+<td>Estimativa</td>
+</tr>
+<tr>
+<td>Espessura da ave</td>
+<td>28 mm</td>
+<td>Estimativa</td>
+</tr>
+<tr>
+<td>Diâmetro do furo</td>
+<td>18,5 mm (folga de 0,6 mm)</td>
+<td>Estimativa</td>
+</tr>
+<tr>
+<td>Início do furo, a partir do plano</td>
+<td>85 mm</td>
+<td>Estimativa</td>
+</tr>
+<tr>
+<td>Silhueta (corpo, bico, cauda, pernas, pés)</td>
+<td>160,4 × 226 mm na versão refeita</td>
+<td>Imagem de referência</td>
+</tr>
+<tr>
+<td>Sapatas dos pés (versão final)</td>
+<td>32 × 28 × 12 mm</td>
+<td>Estimativa</td>
+</tr>
+<tr>
+<td>Encaixes na base (versão final)</td>
+<td>32,5 × 28,5 mm, cerca de 6 mm de profundidade</td>
+<td>Estimativa</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Ferramentas utilizadas</h2>
+<div class="rolagem"><table>
+<thead>
+<tr>
+<th>Ferramenta do Tinkercad</th>
+<th>Uso no projeto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cilindro (sólido e orifício)</td>
+<td>Corpo anelar, vazio central e furo do tubo</td>
+</tr>
+<tr>
+<td>Caixa (sólido e orifício)</td>
+<td>Abertura do anel, pernas, pés e base</td>
+</tr>
+<tr>
+<td>Polígono com 3 lados</td>
+<td>Bico e penas da cauda</td>
+</tr>
+<tr>
+<td>Orifício</td>
+<td>Transformar uma forma em recorte</td>
+</tr>
+<tr>
+<td>Agrupar (Cmd + G)</td>
+<td>Unir sólidos e efetivar os recortes</td>
+</tr>
+<tr>
+<td>Duplicar (Cmd + D) e Espelhar (M)</td>
+<td>Repetir penas e criar a segunda perna</td>
+</tr>
+<tr>
+<td>Rotação</td>
+<td>Inclinar as pernas e pôr a ave em pé</td>
+</tr>
+<tr>
+<td>Régua</td>
+<td>Digitar dimensões e posições em milímetros</td>
+</tr>
+<tr>
+<td>Soltar no plano (D) e elevação (Cmd + setas)</td>
+<td>Apoiar e levantar as peças</td>
+</tr>
+<tr>
+<td>Cubo de visualização</td>
+<td>Alternar entre vistas superior, frontal e lateral</td>
+</tr>
+<tr>
+<td>Propriedades e cores</td>
+<td>Arredondar a base (raio) e aplicar preto</td>
+</tr>
+<tr>
+<td>Importar (versão refeita)</td>
+<td>Trazer o SVG da silhueta como forma sólida</td>
+</tr>
+<tr>
+<td>Vetorização por código (Python), fora do Tinkercad</td>
+<td>Converter a silhueta da imagem em arquivo SVG</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os atalhos indicados são os do macOS.</p>
+<h2>Primeira versão: formas básicas</h2>
+<p>A ave foi modelada deitada, que é também a posição de impressão, e depois posta em pé. As medidas seguem a ordem largura × profundidade × altura, em milímetros. X e Y indicam o canto de menor valor de cada forma, a partir do centro do plano.</p>
+<h3>1. Referência e plano de trabalho</h3>
+<p>O símbolo de referência foi observado antes da modelagem. Em seguida, a régua foi posicionada no centro do plano vazio.</p>
+<figure class="passo"><a href="imagens/tk-figura-01.jpg"><img loading="lazy" src="imagens/tk-figura-01.jpg" alt="Símbolo de referência publicado na página"></a><figcaption>Figura 1. Símbolo de referência publicado na página.</figcaption></figure>
+<figure class="passo"><a href="imagens/tk-figura-02.jpg"><img loading="lazy" src="imagens/tk-figura-02.jpg" alt="Plano de trabalho vazio"></a><figcaption>Figura 2. Plano de trabalho vazio.</figcaption></figure>
+<h3>2. Corpo da ave</h3>
+<p>Um Cilindro sólido foi alongado para 162 × 176 × 28, em X −81 e Y −63. Ele forma o corpo e o pescoço.</p>
+<figure class="passo"><a href="imagens/tk-figura-03.jpg"><img loading="lazy" src="imagens/tk-figura-03.jpg" alt="Cilindro do corpo dimensionado"></a><figcaption>Figura 3. Cilindro do corpo dimensionado.</figcaption></figure>
+<h3>3. Vazio central</h3>
+<p>Um segundo cilindro, definido como Orifício (100 × 88 × 40), foi colocado em X −49 e Y 0. Por estar deslocado para cima, deixa o corpo mais largo embaixo.</p>
+<figure class="passo"><a href="imagens/tk-figura-04.jpg"><img loading="lazy" src="imagens/tk-figura-04.jpg" alt="Cilindro orifício do vazio central"></a><figcaption>Figura 4. Cilindro orifício do vazio central.</figcaption></figure>
+<h3>4. Abertura do anel</h3>
+<p>Uma Caixa como Orifício (60 × 22 × 40), em X 35 e Y 37, abriu o anel entre o bico e a cauda. As três formas foram então agrupadas.</p>
+<figure class="passo"><a href="imagens/tk-figura-05.jpg"><img loading="lazy" src="imagens/tk-figura-05.jpg" alt="Caixa orifício posicionada"></a><figcaption>Figura 5. Caixa orifício posicionada.</figcaption></figure>
+<figure class="passo"><a href="imagens/tk-figura-06.jpg"><img loading="lazy" src="imagens/tk-figura-06.jpg" alt="Anel aberto após o agrupamento"></a><figcaption>Figura 6. Anel aberto após o agrupamento.</figcaption></figure>
+<h3>5. Bico</h3>
+<p>Na forma Polígono, o controle Lados foi reduzido a 3. O prisma triangular (24 × 26 × 28) foi posto em X 45 e Y 50, com a ponta para baixo.</p>
+<figure class="passo"><a href="imagens/tk-figura-07.jpg"><img loading="lazy" src="imagens/tk-figura-07.jpg" alt="Bico triangular"></a><figcaption>Figura 7. Bico triangular.</figcaption></figure>
+<h3>6. Penas da cauda</h3>
+<p>Um triângulo de 12 × 22 × 28 foi espelhado na vertical, para apontar para cima, e duplicado. As três penas ficaram em (56; 26), (66; 22) e (76; 18).</p>
+<figure class="passo"><a href="imagens/tk-figura-08.jpg"><img loading="lazy" src="imagens/tk-figura-08.jpg" alt="Bico e três penas"></a><figcaption>Figura 8. Bico e três penas.</figcaption></figure>
+<h3>7. Pernas</h3>
+<p>Uma caixa de 9 × 48 × 14 foi girada 24°. A segunda perna resultou de Duplicar e Espelhar na horizontal.</p>
+<figure class="passo"><a href="imagens/tk-figura-09.jpg"><img loading="lazy" src="imagens/tk-figura-09.jpg" alt="Rotação da primeira perna"></a><figcaption>Figura 9. Rotação da primeira perna.</figcaption></figure>
+<figure class="passo"><a href="imagens/tk-figura-10.jpg"><img loading="lazy" src="imagens/tk-figura-10.jpg" alt="Segunda perna, duplicada e espelhada"></a><figcaption>Figura 10. Segunda perna, duplicada e espelhada.</figcaption></figure>
+<h3>8. Pés</h3>
+<p>Duas caixas de 30 × 12 × 14 foram colocadas em X −60 e X 30, ambas em Y −113. A profundidade inicial, de 8 mm, foi ampliada para completar a altura prevista.</p>
+<figure class="passo"><a href="imagens/tk-figura-11.jpg"><img loading="lazy" src="imagens/tk-figura-11.jpg" alt="Pés na dimensão final"></a><figcaption>Figura 11. Pés na dimensão final.</figcaption></figure>
+<h3>9. União da ave</h3>
+<p>Todas as formas foram agrupadas em uma única peça de 169 × 226 × 28.</p>
+<figure class="passo"><a href="imagens/tk-figura-12.jpg"><img loading="lazy" src="imagens/tk-figura-12.jpg" alt="Ave agrupada, vista superior"></a><figcaption>Figura 12. Ave agrupada, vista superior.</figcaption></figure>
+<h3>10. Ave em pé</h3>
+<p>Na vista lateral direita, a peça foi girada −90°. A tecla D a apoiou no plano, e a elevação de 14 mm reservou a espessura da base. O topo ficou a 240 mm.</p>
+<figure class="passo"><a href="imagens/tk-figura-13.jpg"><img loading="lazy" src="imagens/tk-figura-13.jpg" alt="Rotação de −90° na vista lateral"></a><figcaption>Figura 13. Rotação de −90° na vista lateral.</figcaption></figure>
+<h3>11. Furo do tubo</h3>
+<p>Um cilindro Orifício de 18,5 × 18,5 × 170 foi posto em X −15,25 e Y −9,25, com elevação de 85 mm, e agrupado à ave. O tubo entra pelo pescoço, cruza o vazio e encaixa cerca de 42 mm no corpo. Com 190 mm de comprimento, sobra cerca de 35 mm acima da cabeça.</p>
+<figure class="passo"><a href="imagens/tk-figura-14.jpg"><img loading="lazy" src="imagens/tk-figura-14.jpg" alt="Furo do tubo com 170 mm de altura"></a><figcaption>Figura 14. Furo do tubo com 170 mm de altura.</figcaption></figure>
+<h3>12. Base</h3>
+<p>Uma caixa de 180 × 140 × 14 foi centralizada (X −90, Y −70). O controle Raio (3,15) arredondou as arestas, e a base e a ave receberam a cor preta.</p>
+<figure class="passo"><a href="imagens/tk-figura-15.jpg"><img loading="lazy" src="imagens/tk-figura-15.jpg" alt="Dimensões e posição da base"></a><figcaption>Figura 15. Dimensões e posição da base.</figcaption></figure>
+<figure class="passo"><a href="imagens/tk-figura-16.jpg"><img loading="lazy" src="imagens/tk-figura-16.jpg" alt="Base com arestas arredondadas e cor preta"></a><figcaption>Figura 16. Base com arestas arredondadas e cor preta.</figcaption></figure>
+<h3>13. Resultado</h3>
+<figure class="passo"><a href="imagens/tk-figura-17.jpg"><img loading="lazy" src="imagens/tk-figura-17.jpg" alt="Modelo final em perspectiva"></a><figcaption>Figura 17. Modelo final em perspectiva.</figcaption></figure>
+<figure class="passo"><a href="imagens/tk-figura-18.jpg"><img loading="lazy" src="imagens/tk-figura-18.jpg" alt="Modelo final em vista frontal"></a><figcaption>Figura 18. Modelo final em vista frontal.</figcaption></figure>
+<h2>O que não correspondeu à referência</h2>
+<p>Na comparação com o símbolo (Figura 1), a primeira versão (Figuras 17 e 18) não ficou igual e por isso foi refeita.</p>
+<ul>
+<li>O corpo resultou em um anel regular, sem o desenho do pescoço e da cabeça.</li>
+<li>O bico, a cauda e as pernas eram formas geométricas simples, encostadas umas nas outras.</li>
+<li>Os pés ficaram como barras, sem os dedos.</li>
+</ul>
+<h2>Versão refeita: silhueta vetorizada</h2>
+<p>A ave anterior foi excluída e a base foi mantida (Figuras 15 e 16). X e Y seguem a mesma convenção da primeira versão.</p>
+<h3>1. Vetorização da referência</h3>
+<p>Uma captura do símbolo (Figura 1) foi convertida em um contorno único, suavizado, e salva em SVG com 160,4 × 226 mm.</p>
+<figure class="passo"><a href="imagens/tk-figura-19.png"><img loading="lazy" src="imagens/tk-figura-19.png" alt="Prévia do contorno vetorizado"></a><figcaption>Figura 19. Prévia do contorno vetorizado.</figcaption></figure>
+<h3>2. Importação e espessura</h3>
+<p>O arquivo foi carregado manualmente pela opção Importar. No campo de altura, a forma passou de 10 para 28 mm.</p>
+<figure class="passo"><a href="imagens/tk-figura-20.jpg"><img loading="lazy" src="imagens/tk-figura-20.jpg" alt="Silhueta importada no Tinkercad"></a><figcaption>Figura 20. Silhueta importada no Tinkercad.</figcaption></figure>
+<h3>3. Ave em pé</h3>
+<p>A forma foi posta em X −80 e, na vista lateral direita, girada −90°. A tecla D a apoiou no plano, a elevação de 14 mm reservou a espessura da base, e Y −14 a centralizou.</p>
+<figure class="passo"><a href="imagens/tk-figura-21.jpg"><img loading="lazy" src="imagens/tk-figura-21.jpg" alt="Ave em pé, vista lateral"></a><figcaption>Figura 21. Ave em pé, vista lateral.</figcaption></figure>
+<figure class="passo"><a href="imagens/tk-figura-22.jpg"><img loading="lazy" src="imagens/tk-figura-22.jpg" alt="Ave em pé sobre a base, vista frontal"></a><figcaption>Figura 22. Ave em pé sobre a base, vista frontal.</figcaption></figure>
+<h3>4. Furo do tubo</h3>
+<p>Um cilindro Orifício de 18,5 × 18,5 × 170 foi posto em X −17,25 e Y −9,25, com elevação de 85 mm, e agrupado à ave. O tubo encaixa cerca de 44 mm no corpo, e sobra cerca de 36 mm acima da cabeça.</p>
+<figure class="passo"><a href="imagens/tk-figura-23.jpg"><img loading="lazy" src="imagens/tk-figura-23.jpg" alt="Seleção da ave e do furo antes do agrupamento"></a><figcaption>Figura 23. Seleção da ave e do furo antes do agrupamento.</figcaption></figure>
+<h3>5. Versão corrigida</h3>
+<p>A ave recebeu a cor preta. O contorno passou a corresponder ao da imagem de referência.</p>
+<figure class="passo"><a href="imagens/tk-figura-24.jpg"><img loading="lazy" src="imagens/tk-figura-24.jpg" alt="Modelo final em perspectiva"></a><figcaption>Figura 24. Modelo final em perspectiva.</figcaption></figure>
+<figure class="passo"><a href="imagens/tk-figura-25.jpg"><img loading="lazy" src="imagens/tk-figura-25.jpg" alt="Modelo final em vista frontal"></a><figcaption>Figura 25. Modelo final em vista frontal.</figcaption></figure>
+<h3>6. Encaixe dos pés e separação das peças</h3>
+<p>Duas caixas de 32 × 28 × 12 mm (X −62 e X 32, Y −14, elevação 8 mm) foram agrupadas à ave como sapatas, que alcançam os dois pés. Na base, duas caixas Orifício de 32,5 × 28,5 × 10 mm (X −62,25 e X 31,75, Y −14,25, elevação 7,8 mm) abriram encaixes de cerca de 6 mm de profundidade, com folga de 0,25 mm em cada lado.</p>
+<figure class="passo"><a href="imagens/tk-figura-26.jpg"><img loading="lazy" src="imagens/tk-figura-26.jpg" alt="Sapatas unidas à ave, assentadas nos encaixes"></a><figcaption>Figura 26. Sapatas unidas à ave, assentadas nos encaixes.</figcaption></figure>
+<p>Em seguida, a ave foi girada 90°, apoiada no plano com a tecla D e deslocada para o lado da base. Cada peça pode ser selecionada e exportada separadamente (comando Exportar, apenas com a forma selecionada, em STL).</p>
+<figure class="passo"><a href="imagens/tk-figura-27.jpg"><img loading="lazy" src="imagens/tk-figura-27.jpg" alt="Base e ave separadas, prontas para exportação"></a><figcaption>Figura 27. Base e ave separadas, prontas para exportação.</figcaption></figure>
+<h2>Dificuldades e ajustes nas duas versões</h2>
+<ul>
+<li><strong>Rotação:</strong> o campo de ângulo não aceitou digitação, e algumas tentativas resultaram em ângulos incorretos. A solução foi girar na vista lateral, pelo anel interno do transferidor.</li>
+<li><strong>Furo inclinado:</strong> na primeira tentativa, o cilindro assentou sobre a cabeça curva e ficou inclinado. Ele foi excluído e recriado em área livre do plano.</li>
+<li><strong>Profundidade do furo:</strong> com início a 119 mm, o encaixe no corpo teria só 8 mm. O início foi baixado para 85 mm.</li>
+<li><strong>Dedos:</strong> os pequenos triângulos dos dedos não puderam ser aplicados, e os pés ficaram como barras simples.</li>
+<li><strong>Bico e cauda:</strong> ficaram muito próximos, o que convém revisar antes da impressão.</li>
+</ul>
+<p>Na versão refeita, o pé esquerdo, que ficava cerca de 3 mm acima da base, passou a se apoiar em uma sapata. Os dedos continuam finos e podem quebrar na impressão ou no manuseio.</p>
+<h2>Impressão, montagem, segurança e pendências</h2>
+<p>Os parâmetros abaixo são os indicados na página para o modelo original.</p>
+<div class="rolagem"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Indicação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Impressora</td>
+<td>Bambu Lab A1, bico de 0,4 mm</td>
+</tr>
+<tr>
+<td>Material</td>
+<td>PETG preto (PLA pode amolecer ao sol ou no calor)</td>
+</tr>
+<tr>
+<td>Altura de camada</td>
+<td>0,20 mm (sugerida)</td>
+</tr>
+<tr>
+<td>Paredes</td>
+<td>Ave: 3; base: 4</td>
+</tr>
+<tr>
+<td>Preenchimento</td>
+<td>Ave: 15%; base: 50%</td>
+</tr>
+<tr>
+<td>Posição</td>
+<td>Ave deitada; base em separado</td>
+</tr>
+</tbody>
+</table></div>
+<p>A página orienta testar o encaixe a seco, lixar se necessário e colar os pés com epóxi ou cianoacrilato em gel, em local ventilado. O tubo deve entrar sem ser forçado.</p>
+<p>⚠️ A estabilidade deste modelo não foi calculada. Para o modelo original, a página estima que um empurrão de cerca de 140 gramas-força no alto do tubo pode derrubar o conjunto e quebrar o vidro. Mantenha longe de crianças, animais e áreas de passagem. A jiboia é tóxica se mastigada.</p>
+<p>Antes de imprimir:</p>
+<ul>
+<li>Medir o diâmetro e o comprimento do tubo</li>
+<li>Testar o furo em uma peça de prova (restam cerca de 4,75 mm de parede em cada lado)</li>
+<li>Exportar ave e base em arquivos separados</li>
+<li>Conferir no fatiador a ponte do furo do tubo, que ficará na horizontal</li>
+<li>Testar o encaixe das sapatas em uma peça de prova</li>
+</ul>
+</main><footer><p class="nota">Licença CC BY-NC 4.0. A imagem de referência do sankofa não está coberta por ela. O símbolo sankofa é patrimônio cultural dos povos Akan.</p></footer></body></html>
